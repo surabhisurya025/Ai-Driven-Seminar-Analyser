@@ -1,0 +1,10 @@
+streamlit
+pandas
+altair
+streamlit-mic-recorder
+faster-whisper
+sentence-transformers
+torch          # choose correct version for your system/cuda; CPU-only if needed
+faster-whisper
+ffmpeg-python   # optional; we used subprocess + ffmpeg binary
+
